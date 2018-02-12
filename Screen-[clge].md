@@ -19,7 +19,7 @@ scr = Screen(20, 20, "$", 0.1, True, True, 15)
 * clear_objects_list(): Remove all objects from the screen (Not necessary if auto_clear_objects_list option is enabled)
 * do_timeout(): Do the timeout (Not necessary if auto_timeout option is enabled)
 
-### Use example
+### Example
 This:
 ```python
 from clge import Screen
