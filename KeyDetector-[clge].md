@@ -26,7 +26,7 @@ while True:
     print(w_detector.detect())
 ```
 Will result in:
-(Whe while loop runned 5 times. The first 2 times I didn't press the w button)
+(The while loop runned 5 times. The first 2 times I didn't press the w button)
 ```
 False
 False
