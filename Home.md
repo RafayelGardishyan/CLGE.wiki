@@ -1,9 +1,10 @@
 # CLGE
-
+[[license]](https://github.com/RafayelGardishyan/CLGE/blob/master/LICENSE)
+[[purpose]](https://github.com/RafayelGardishyan/CLGE/wiki/Purpose)
+[[contributing]](https://github.com/RafayelGardishyan/CLGE/blob/master/CONTRIBUTING.md)
+[[code of conduct]](https://github.com/RafayelGardishyan/CLGE/blob/master/CODE_OF_CONDUCT.md)
 
 ## [Getting Started](https://github.com/RafayelGardishyan/CLGE/wiki/Getting-Started)
-
-### [Purpose](https://github.com/RafayelGardishyan/CLGE/wiki/Purpose)
 
 ### [Installing CLGE](https://github.com/RafayelGardishyan/CLGE/wiki/Install-CLGE)
 
