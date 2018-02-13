@@ -1,4 +1,4 @@
-## Screen(width, height, symbol='#', timeout=1.0, auto_clear_objects_list=False, auto_timeout=True, default_color=15, change_console_size=False)
+## Screen(width, height, symbol='#', border=True, timeout=1.0, auto_clear_objects_list=False, auto_timeout=True, default_color=15, change_console_size=False)
 [[source]](https://github.com/RafayelGardishyan/CLGE/blob/master/clge/drawer.py)
 
 The screen object is necessary to init if you want to output data to the screen.
@@ -7,7 +7,7 @@ The screen object is necessary to init if you want to output data to the screen.
 ```python
 from clge import Screen
 
-scr = Screen(20, 20, "$", 0.1, True, True, 15, False)
+scr = Screen(20, 20, "$", 0.1, True, True, True, 15, False)
 ```
 
 ### Functions
@@ -19,13 +19,14 @@ scr = Screen(20, 20, "$", 0.1, True, True, 15, False)
 * clear_objects_list(): Remove all objects from the screen (Not necessary if auto_clear_objects_list option is enabled)
 * do_timeout(): Do the timeout (Not necessary if auto_timeout option is enabled)
 * set_console_size(width, height): Sets console size to given arguments
+###### Notice: To change the border option just do ``scr.border = False/True``
 
 ### Example
 This:
 ```python
 from clge import Screen
 
-scr = Screen(20, 20, "$", 0.1, True, True, 15, False)
+scr = Screen(20, 20, "$", 0.1, True, True, True, 15, False)
 
 scr.add_object(10, 10, "@", 15)
 
