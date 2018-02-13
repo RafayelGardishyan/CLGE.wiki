@@ -1,7 +1,7 @@
 ## Creating plugins for CLGE
 [[plugin template]](https://github.com/RafayelGardishyan/CLGE/blob/master/SamplePlugin.zip)
 
-To make a plugin for CLGE the only dependencies are:
+To make a plugin for CLGE you need to:
 1. Download the plugin template
 2. Unzip it
 3. Make changes in ``plugin.py`` or make your own files (don't forget to add your changes to ``__init__.py``, and if you use external packages, add them to ``packages.json``)
