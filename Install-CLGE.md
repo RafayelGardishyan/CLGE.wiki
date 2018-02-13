@@ -6,4 +6,4 @@
 1. Run the `clge_manager.py` file. If you'll be asked to enter a command just press ENTER. Input your project name
 1. Your first project is created
 
-###### P.S. CLGE install packages it needs. If some needed packages don't install CLGE will not work. So be sure to install all packages in `clge/packages.json`
+###### P.S. CLGE installs packages it needs. If some needed packages don't install CLGE will not work. So be sure to install all packages in `clge/packages.json`
