@@ -1,7 +1,7 @@
 ## convert_to_code(char) and convert_to_char(code)
 [[source]](https://github.com/RafayelGardishyan/CLGE/blob/master/clge/key_detector.py#L37)
 
-This two converters help you to convert char (a letter in string format) to code (a number) and otherwise
+This two converters help you to convert char (a letter in string format) to code (a number) and back
 
 ### Init and Example
 This:
