@@ -15,6 +15,8 @@ To install, first download the plugin zip file. Move it to your clge_manager.py 
 ### Uninstall Plugin
 To uninstall a plugin run clge_manager.py and if you'll be asked to input a command input ``uninstall``. Then input the plugin name. (You can get the plugin list by entering ``plugins`` in place of ``uninstall``). After a while it will be uninstalled.
 
+### [Creating Plugins](https://github.com/RafayelGardishyan/CLGE/wiki/Creating-Plugin)
+
 ### Use
 You can find the whole documentation on the wiki:
 
