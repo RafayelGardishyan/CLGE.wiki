@@ -1,2 +1,20 @@
 ## Getting started with CLGE
-This section is empty now. More info coming soon
+Creating your first game
+
+### Installing and creating first project
+Follow the installing tutorial: [[installing]](https://github.com/RafayelGardishyan/CLGE/wiki/Install-CLGE)
+When you created the project folder, open it. Your file tree should have this look:
+```
+project_name/
+            /clge/
+                 /...
+            /main.py
+            /logic.py
+            /data.py
+            /data.json
+            /interaction.py
+            /screen.py
+            /settings.py
+            /sounds.py
+            /test.py 
+```
