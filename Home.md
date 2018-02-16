@@ -14,5 +14,7 @@
 
 ### [Creating Plugins](https://github.com/RafayelGardishyan/CLGE/wiki/Creating-Plugin)
 
+### [Color List](https://github.com/RafayelGardishyan/CLGE/wiki/Colors)
+
 ### [API Reference](https://github.com/RafayelGardishyan/CLGE/wiki/API-Reference)
 
