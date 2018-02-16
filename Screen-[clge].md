@@ -19,6 +19,10 @@ scr = Screen(20, 20, "$", 0.1, True, True, True, 15, False)
 * clear_objects_list(): Remove all objects from the screen (Not necessary if auto_clear_objects_list option is enabled)
 * do_timeout(): Do the timeout (Not necessary if auto_timeout option is enabled)
 * set_console_size(width, height): Sets console size to given arguments
+* auto_clear_objects_list_setter(value): Sets the value to the setting
+* auto_timeout_setter(value): Sets the value to the setting
+* color_setter(value): Sets the value to the setting
+* console_change_setter(value): Sets the value to the setting
 ###### Notice: To change the border option just do ``scr.border = False/True``
 
 ### Example
