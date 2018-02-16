@@ -24,3 +24,7 @@ project_name/
 ```
 Now open the ``project_folder`` folder and run ``main.py``.
 Congrats! You've installed CLGE and runned your first project! 👍 
+
+### Modifying your first game
+
+###### Coming soon!
