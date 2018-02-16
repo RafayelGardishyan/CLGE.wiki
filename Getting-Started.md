@@ -6,6 +6,9 @@ Follow the installing tutorial: [[installing]](https://github.com/RafayelGardish
 
 When you created the project folder, open it. Your file tree should have this look:
 ```
+clge/
+    /...
+clge_manager.py
 project_name/
             /clge/
                  /...
@@ -19,3 +22,5 @@ project_name/
             /sounds.py
             /test.py 
 ```
+Now open the ``project_folder`` folder and run ``main.py``.
+Congrats! You've installed CLGE and runned your first project! 👍 
