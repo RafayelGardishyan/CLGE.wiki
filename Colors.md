@@ -1,4 +1,5 @@
 ## This are tho color codes you can use:
+###### Note: Color Previews after table
 
 |Code | Description         |
 |-----|---------------------|
@@ -259,3 +260,6 @@
 | 254 | grey_89             |
 | 255 | grey_93             |
 | 256 | default             |
+
+![Colors](https://raw.githubusercontent.com/RafayelGardishyan/CLGE/master/colors.png "Colors")
+![Background Colors](https://raw.githubusercontent.com/RafayelGardishyan/CLGE/master/colorsbg.png "Colors")
