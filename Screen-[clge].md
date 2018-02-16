@@ -1,4 +1,4 @@
-## Screen(width, height, symbol='#', border=True, timeout=1.0, auto_clear_objects_list=False, auto_timeout=True, default_color=15, change_console_size=False)
+## Screen(width, height, symbol='#', border=True)
 [[source]](https://github.com/RafayelGardishyan/CLGE/blob/master/clge/drawer.py)
 
 The screen object is necessary to init if you want to output data to the screen.
@@ -7,7 +7,7 @@ The screen object is necessary to init if you want to output data to the screen.
 ```python
 from clge import Screen
 
-scr = Screen(20, 20, "$", 0.1, True, True, True, 15, False)
+scr = Screen(20, 20, "$", True)
 ```
 
 ### Functions
@@ -30,7 +30,8 @@ This:
 ```python
 from clge import Screen
 
-scr = Screen(20, 20, "$", 0.1, True, True, True, 15, False)
+scr = Screen(20, 20, "$", True)
+scr.auto_clear_objects_list_setter(True)
 
 scr.add_object(10, 10, "@", 15)
 
