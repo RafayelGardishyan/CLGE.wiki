@@ -15,3 +15,9 @@ Will result in:
 Hello World
 ```
 (White text, Black background)
+
+[RJCB: using color codes is IMHO a bit outdated, rewrite code to use enums. Also the meaning of the True is not obvious, suggest to replace it by another enum to make meaning clear:
+
+print(paint_text("Hello World", white, black, enum_name_no_idea_what_it_does))
+
+]
