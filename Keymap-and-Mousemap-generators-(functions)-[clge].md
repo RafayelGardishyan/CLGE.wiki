@@ -6,6 +6,9 @@
 This are functions to generate the KeyDetector and MouseDetector objects faster.
 
 ### Init and Example
+
+[RJCB: remove init, assume user can do that. Keep example]
+
 This:
 ```python
 from clge import generate_keymap, generate_mousemap
@@ -26,3 +29,5 @@ Will result in:
 ```
 {'up': <clge.key_detector.KeyDetector object at 0x0000027B64B520F0>, 'down': <clge.key_detector.KeyDetector object at 0x0000027B6660C390>} {'left': <clge.mouse_detector.MouseDetector object at 0x0000027B64977630>, 'right': <clge.mouse_detector.MouseDetector object at 0x0000027B649776D8>}
 ```
+
+[RJCB: add example how to use it in practice]
