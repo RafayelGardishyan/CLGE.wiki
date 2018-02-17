@@ -14,3 +14,5 @@ Will result in:
 ```
 65 , 4
 ```
+
+[RJCB: looks like a private function to me, suggest to move doc and example to Doxygen]
