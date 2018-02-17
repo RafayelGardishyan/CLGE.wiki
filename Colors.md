@@ -1,6 +1,10 @@
 ## This are tho color codes you can use:
 ###### Note: Color Previews after table
 
+[RJCB: Just link to the source of this table]
+
+[RJCB: Using color codes feels rather outdated, nowadays we use enumerations or strings] 
+
 |Code | Description         |
 |-----|---------------------|
 | 0   | black               |
