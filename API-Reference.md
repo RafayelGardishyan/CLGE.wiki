@@ -1,4 +1,9 @@
 ## API Reference
+
+[RJCB: I think it is admirable to document the API (yes, I think this word can be used here), but I wonder if using Doxygen (or another code documentation tool) would not be preferable, especially for you maintaining the code and documentation]
+
+[RJCB: What would IMHO be fit for a Wiki, would be minimal examples (as you already do in some pages)] 
+
 * [Screen [clge]](https://github.com/RafayelGardishyan/CLGE/wiki/Screen-%5Bclge%5D)
 * [KeyDetector [clge]](https://github.com/RafayelGardishyan/CLGE/wiki/KeyDetector-%5Bclge%5D)
 * [MouseDetector [clge]](https://github.com/RafayelGardishyan/CLGE/wiki/MouseDetector-%5Bclge%5D)
