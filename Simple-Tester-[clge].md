@@ -1,4 +1,7 @@
 ## SimpleTester(testing_rounds)
+
+[RJCB: Awesome you do this testing! Next step is using an existing testing framework. Then this page can be removed :-) ]
+
 [[source]](https://github.com/RafayelGardishyan/CLGE/blob/master/clge/testing/simple_test.py#L7) 
 
 This is a simple utility to test your games
