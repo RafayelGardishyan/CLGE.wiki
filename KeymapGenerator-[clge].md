@@ -23,3 +23,5 @@ kg.add("up", "w")
 kg.add("down", "s")
 keys = kg.generate()
 ```
+
+[RJCB: let example show how user would use it. Demonstrate the problem it solves]
