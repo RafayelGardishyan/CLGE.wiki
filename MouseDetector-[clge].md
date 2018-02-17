@@ -1,7 +1,7 @@
 ## MouseDetector(key)
 [[source]](https://github.com/RafayelGardishyan/CLGE/blob/master/clge/mouse_detector.py#L13)
 
-###### Warning: On linux you'll maybe need sudo to run your project with interaction
+###### Warning: On linux you'll maybe need sudo to run your project with interaction [RJCB: again, bad idea: see KeyDetector]
 
 With the MouseDetector object you can detect Mouse events and use them in your projects
 
