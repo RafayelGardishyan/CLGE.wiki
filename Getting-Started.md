@@ -4,6 +4,8 @@ Creating your first game
 ### Installing and creating first project
 Follow the installing tutorial: [[installing]](https://github.com/RafayelGardishyan/CLGE/wiki/Install-CLGE)
 
+[RJCB: remove file tree, it is too detailed]
+ 
 When you created the project folder, open it. Your file tree should have this look:
 ```
 clge/
