@@ -4,6 +4,9 @@
 The screen object is necessary to init if you want to output data to the screen.
 
 ### Init
+
+[RJCB: assume user can do that]
+
 ```python
 from clge import Screen
 
@@ -11,6 +14,9 @@ scr = Screen(20, 20, "$", True)
 ```
 
 ### Functions
+
+[RJCB: move to doc generation tool, e.g. Doxygen, as maintance by you may become too much of a burden]
+
 * render(): Renders the screen
 * clear_screen(): Clears the screen
 * add_object(x, y, symbol=default_symbol, color=default_color): Adds an object to the screen
@@ -26,6 +32,9 @@ scr = Screen(20, 20, "$", True)
 ###### Notice: To change the border option just do ``scr.border = False/True``
 
 ### Example
+
+[RJCB: Keep this]
+
 This:
 ```python
 from clge import Screen
